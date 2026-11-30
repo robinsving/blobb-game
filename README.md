@@ -4,6 +4,8 @@
 
 # Blobb
 
+**[▶ Play Blobb in your browser: blobb.sving.cc](https://blobb.sving.cc/)**
+
 A short story-driven puzzle platformer made from a child's crayon drawing.
 
 Two narrators you never see tell Blobb's story, and what they say changes the world as you
